@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta property="og:url" content="https://georgesfifadatabase.com/register" />
+  <title>Register - Fifa Stat Library</title>
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      background-color: #0a8a59;
+      font-family: 'Arial', sans-serif;
+    }
+    .container {
+      width: 75%;
+      margin-top: 50px;
+      text-align: center;
+      background-color: #ffffff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .form-input {
+      margin: 10px 0;
+      padding: 10px 15px;
+      width: calc(100% - 30px);
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    .button {
+      display: inline-block;
+      padding: 10px 15px;
+      margin: 10px 0;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .button:hover {
+      background-color: #45a049;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Register for Fifa Stat Library</h1>
+    <form action="/perform_registration" method="POST">
+      <input type="text" name="username" placeholder="Username" class="form-input" required>
+      <input type="email" name="email" placeholder="Email" class="form-input" required>
+      <input type="password" name="password" placeholder="Password" class="form-input" required>
+      <input type="password" name="confirm_password" placeholder="Confirm Password" class="form-input" required>
+      <button type="submit" class="button">Register</button>
+    </form>
+  </div>
+</body>
+</html>
